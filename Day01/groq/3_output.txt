@@ -1,0 +1,19 @@
+(.venv) PS D:\ai_class\Ai-Training\Day01> python .\3_groq_chat.py  
+          
+Chat Turn 1:
+Loop over a list by using a **for** loop, which assigns each element to a temporary variable on each iteration. Inside the loop you can process or print the element.  
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    print(item)
+```
+Chat Turn 2 (remembers Turn 1):
+Use `str.startswith('m')` inside the loop to test each word and print only those that return `True`.  
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    if item.startswith('m'):
+        print(item)
+```

@@ -1,0 +1,36 @@
+(.venv) PS D:\ai_class\Ai-Training\Day01> python .\request_api.py
+HTTP Status Code: 200
+{
+    "id": "chatcmpl-d759b3ba-496f-418e-aba0-8dcd8abf3489",
+    "object": "chat.completion",
+    "created": 1796540249,
+    "model": "qwen/qwen3.8-27b",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "Imagine you are trying to understand a long sentence, but you only remember the last few words you read. If the sentence started with \"The cat that chased the mouse and broke the vase was actually sleeping peacefully,\" and you only focus on the end, you might miss that the cat is *sleeping*, even though it did all those other things earlier.\n\nThat\u2019s the problem older AI models (called RNNs or LSTMs) had. They read text one word at a time, in a straight line, like a conveyor belt. They struggled to remember information from the very beginning by the time they reached the end.\n\n**The Transformer changed everything by letting the AI \"look at the whole sentence at once.\"**\n\nHere\u2019s a simple way to think about it, using an analogy:\n\n### \ud83d\udd75\ufe0f\u200d\u2642\ufe0f The Detective at a Crime Scene\n\nImagine you\u2019re a detective at a crime scene.\n- **Old AI (RNN):** You walk into the room, look at the first item, then the second, then the third. By the time you reach the 50th item, you\u2019ve forgotten the first. You\u2019re slow and easily forgetful.\n- **Transformer AI:** You stand in the middle of the room and **see all the evidence at once**. You can instantly notice that the knife (item #3) is near the broken vase (item #10), even though they\u2019re far apart in your viewing order. You don\u2019t have to walk in sequence.\n\n---\n\n### How It Works (3 Simple Ideas)\n\n#### 1. **Attention Mechanism** (The \"Spotlight\")\nThe Transformer decides which words are most important for each other.\n- Example: In *\"The animal didn't cross the street because it was tired.\"*\n  - \"It\" could refer to \"animal\" or \"street.\"\n  - The Transformer uses **Attention** to realize \"tired\" applies to \"animal,\" not \"street.\"\n  - It puts a \"spotlight\" on relevant words, ignoring others.\n\n#### 2. **Parallel Processing** (Doing Everything at Once)\nInstead of reading word-by-word (slow), the Transformer processes all words **simultaneously**.\n- Think of it like a large orchestra where all musicians play their parts at the same time, rather than one instrument playing after another.\n- This makes Transformers **much faster** to train, especially on powerful hardware like GPUs.\n\n#### 3. **No Memory Loss**\nSince it sees everything at once, it doesn\u2019t suffer from \"forgetting\" long-distance information. It can connect ideas from the first word to the last word easily.\n\n---\n\n### Why Is This Big Deal?\n\n- **Better Understanding:** It captures context, nuance, and relationships between distant parts of a sentence.\n- **Faster Training:** Because it processes data in parallel, it can learn from massive amounts of data quickly.\n- **Scalability:** The more you add (more layers, more parameters), the smarter it gets. This is why we have large, capable AI models today.\n\n---\n\n### Real-World Example\nWhen you ask, *\"What\u2019s the weather in Paris?\"*\n- The Transformer instantly attends to:\n  - \"weather\" (tells it you want forecast info)\n  - \"Paris\" (tells it the location)\n  - \"?\" (tells it this is a question)\n- It doesn\u2019t care that \"Paris\" is 3 words away from \"weather.\" It sees the connection instantly.\n\n### In One Sentence:\n> **A Transformer is a brain that reads an entire sentence at once, uses \"spotlights\" to find which words matter most to each other, and connects ideas instantly no matter how far apart they are.**\n\nThis architecture powers modern AI like ChatGPT, DALL-E, and many search engines."
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+        }
+    ],
+    "usage": {
+        "queue_time": 0.046321331,
+        "prompt_tokens": 30,
+        "prompt_time": 0.001768658,
+        "completion_tokens": 812,
+        "completion_time": 1.551118952,
+        "total_tokens": 842,
+        "total_time": 1.55288761
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_424cb89518",
+    "x_groq": {
+        "id": "req_01m9529bkneees4ycdhbgdc23r",
+        "seed": 579954087
+    },
+    "service_tier": "on_demand"
+}
+(.venv) PS D:\ai_class\Ai-Training\Day01> 

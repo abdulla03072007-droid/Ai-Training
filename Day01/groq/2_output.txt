@@ -1,0 +1,16 @@
+(.venv) PS D:\ai_class\Ai-Training\Day01> python .\2_groq_message_response.py
+Call 1 (list):
+A Python list is an ordered, mutable collection that can hold items of any type. You create it with square brackets, separating the items with commas.
+
+```python
+fruits = ["apple", "banana", "cherry"]
+```
+----------------------------------------
+Call 2 (dictionary - independent):
+A Python dictionary is an unordered collection of key‑value pairs, where each unique key maps to a value. You can retrieve, add, or modify items by referring to their keys.
+
+```python
+person = {"name": "Alice", "age": 30}
+print(person["name"])   # Output: Alice
+```
+----------------------------------------
