@@ -8,7 +8,7 @@ Small, practical exercises for learning how to work with AI and large language m
 |---|---|---|
 | [Day01](Day01/) | Prompting hosted models with Groq and running local models with Ollama | [Groq examples](Day01/groq/) · [Ollama setup guide](Day01/ollama/ollama_windows_powershell_guide.md) |
 | [Day02](Day02/) | Classifying support tickets with zero-shot, few-shot, and JSON prompts | [Assignment files](#day-02-assignment) |
-| [Day03](Day03/) | Retrieval-Augmented Generation (RAG) | [Local notebook](Day03/Rag.ipynb) · [Kaggle notebook](https://www.kaggle.com/code/abdulla03/sessions-3-rag) |
+| [Day03](Day03/) | RAG: chunking, retrieval, and grounded answers | [Local notebook](Day03/Rag.ipynb) · [Kaggle notebook](https://www.kaggle.com/code/abdulla03/sessions-3-rag) |
 
 ## Day 01: Language model basics
 
@@ -47,7 +47,16 @@ The recorded runs used Ollama’s `llama3.2` model with temperature `0`, top-p `
 
 ## Day 03: Retrieval-Augmented Generation (RAG)
 
-RAG gives a language model relevant information to use when answering a question. See the completed assignment in [Rag.ipynb](Day03/Rag.ipynb) or [on Kaggle](https://www.kaggle.com/code/abdulla03/sessions-3-rag).
+ Retrieval-Augmented Generation (RAG) is a way to help an AI answer questions by first finding useful information, then using it to write an answer. It is like looking up a rule in a guide before replying.
+
+The notebook shows how RAG can help answer customer support questions using company policies:
+
+- It prepares AcmeCloud policy text so related rules and conditions stay together.
+- It searches the policies for information related to a customer's question, using both word matching and MiniLM.
+- It gives the matching policy text to Qwen, which writes an answer and cites the policy it used.
+- It changes how many policy sections are provided and compares the answers.
+
+Open the [notebook in this folder](Day03/Rag.ipynb) or [view it on Kaggle](https://www.kaggle.com/code/abdulla03/sessions-3-rag). The notebook uses Qwen and MiniLM models, which may need to download when it runs.
 
 ## Requirements
 
